@@ -1,20 +1,16 @@
 ![DarkMimirX — twin ravens, circuitry and a blue eye](assets/banner.png)
 
-**Where human intelligence meets artificial intelligence. Building tools for threat analysis, OSINT and digital investigations.**
+I’m an intelligence analyst building locally hosted AI tools for decision support. I use intelligence analysis methods to trace claims to their sources, weigh conflicting accounts and explain how much confidence the evidence warrants.
 
-I’m an intelligence analyst building local AI tools to help compare sources, spot contradictions and explain how much confidence a finding deserves.
+## Current Research & Development
 
-## What I’m building
+I’m developing a multimodal assistant that combines computer vision, speech recognition and retrieval-augmented generation (RAG). One question guides my testing: **Can the assistant give a useful answer without overstating what it knows?**
 
-I use a cooperative game as a low-stakes test environment for a local AI assistant. It gives me a way to check answers against known outcomes before applying the same methods to research.
+- **Retrieval and source evaluation** — Can it find the right record when a question is rephrased and flag disagreements between sources?
+- **Context and memory** — Can it use earlier observations to interpret a follow-up question and revise its answer when new evidence arrives?
+- **Performance and reliability** — How quickly does it respond under load, and does a spoken reply preserve the qualifications in the written answer?
 
-One test starts with a simple question: **“Where do I take this item?”** A good answer depends on identifying the right task, distinguishing a pickup from a delivery and checking which guide supports the location. If the evidence only identifies a neighborhood, the assistant should say so. An invented coordinate is a failed test.
-
-I evaluate three things separately:
-
-- **Retrieval** — Did the system find the right record when the question was phrased differently?
-- **Evidence** — Which details does the source support, and where do sources disagree?
-- **Communication** — Does a short spoken answer preserve the caveats in the written one?
+I test these questions in a cooperative game where I can check answers against known outcomes. When a player asks “Where do I take this item?”, the assistant has to identify the active task and distinguish the pickup point from the destination. If the guide names only a neighborhood, an invented coordinate counts as a failed test.
 
 ## Research interests
 
